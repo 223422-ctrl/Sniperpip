@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.18)
+project(sniperpip CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_library(sniperpip SHARED main.cpp)
+target_link_libraries(sniperpip GLESv3 EGL log dl)
